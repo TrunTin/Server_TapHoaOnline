@@ -1,0 +1,8 @@
+node_modules
+# Node.js (Express)
+node_modules/
+.env
+
+# Angular (Client)
+/dist/
+/.angular/
